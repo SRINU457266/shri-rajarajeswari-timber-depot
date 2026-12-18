@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Raja Rajeshwari Timber Depot — quality timber, teak doors and frames, WPC doors, laminated and veneer doors." />
+  <title>Raja Rajeshwari Timber Depot | Quality Timber & Doors</title>
+  <style>
+    :root{--ink:#21170f;--muted:#6d6258;--cream:#f7f2e9;--paper:#fffdf9;--wood:#8a4f2b;--gold:#c89a58;--line:#e8ded0}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(255,253,249,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}.mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,#b87942,#5a321e);display:grid;place-items:center;color:#fff;font-family:Georgia,serif;font-size:23px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700}.links{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:700}.links a:hover{color:var(--wood)}.menu{display:none;border:0;background:none;font-size:25px}
+    .hero{background:radial-gradient(circle at 82% 25%,rgba(200,154,88,.23),transparent 28%),linear-gradient(115deg,#f4eadb,#fbf8f1 60%,#eee0cc);padding:82px 0 76px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}.eyebrow{color:var(--wood);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}.hero h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,68px);line-height:1.04;margin:17px 0 20px;letter-spacing:-1.5px}.hero h1 span{color:var(--wood)}.hero p{max-width:560px;color:var(--muted);font-size:17px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:5px;font-weight:800;font-size:14px;transition:.2s}.primary{background:var(--wood);color:#fff}.primary:hover{background:#65391f;transform:translateY(-2px)}.secondary{border:1px solid #b99a7c;color:var(--ink)}.secondary:hover{background:#fff}
+    .hero-art{min-height:380px;position:relative;display:grid;place-items:center}.wood-card{width:min(390px,90%);height:340px;border-radius:180px 180px 12px 12px;background:repeating-linear-gradient(90deg,#6e3e24 0 12px,#895331 12px 22px,#744326 22px 30px);box-shadow:22px 25px 45px #5b3a242e;position:relative;border:10px solid #d5b18a}.wood-card:before{content:"";position:absolute;inset:25px 32px;border:2px solid #d8b58c;border-radius:145px 145px 4px 4px;box-shadow:inset 0 0 0 8px #744326,inset 0 0 0 10px #d8b58c}.wood-card:after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;border-radius:50%;background:#d8b58c;transform:translate(95px,20px);box-shadow:0 0 0 3px #55301d}.art-tag{position:absolute;bottom:10px;right:0;background:#fffdf9;padding:14px 19px;border:1px solid var(--line);box-shadow:0 12px 30px #49321a18;border-radius:6px;font-family:Georgia,serif;font-size:17px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 40px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-family:Georgia,serif;font-size:clamp(32px,4vw,43px);line-height:1.15;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}.products{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 30px #3b241514}.card-top{height:155px;display:grid;place-items:center;background:linear-gradient(135deg,#e9d5bb,#c79b70);position:relative;overflow:hidden}.card-top:before{content:"";width:100px;height:130px;border:8px solid #704326;background:repeating-linear-gradient(90deg,#895331 0 8px,#a66e43 8px 14px);box-shadow:8px 8px 16px #38200d35}.card:nth-child(2n) .card-top{background:linear-gradient(135deg,#e9e1d2,#bca58a)}.card:nth-child(2n) .card-top:before{border-color:#d4c2a7;background:repeating-linear-gradient(90deg,#75482c 0 7px,#9a6742 7px 13px)}.card:nth-child(3n) .card-top:before{width:145px;height:95px;border-radius:3px;background:repeating-linear-gradient(0deg,#986744 0 8px,#b1845b 8px 13px)}.card-body{padding:20px}.card h3{font-family:Georgia,serif;font-size:21px;margin:0 0 7px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#6d3c23,#a56d42);padding:36px;border-radius:8px;color:#fff;min-height:300px;display:flex;flex-direction:column;justify-content:end}.about-panel strong{font-family:Georgia,serif;font-size:34px;line-height:1.15}.about-panel span{color:#f0d9bd;margin-top:12px}.about-copy h2{font-family:Georgia,serif;font-size:40px;line-height:1.12;margin:10px 0 17px}.about-copy p{color:var(--muted)}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.ticks div:before{content:"✓";color:var(--wood);font-weight:900;margin-right:9px}
+    .contact{background:#2b1c13;color:#fff}.contact .section-head p{color:#d1c1b2}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.contact h2{font-family:Georgia,serif;font-size:42px;line-height:1.12;margin:8px 0 15px}.contact p{color:#d1c1b2}.contact-box{border:1px solid #71543d;border-radius:8px;padding:26px;background:#382519}.contact-line{padding:13px 0;border-bottom:1px solid #5a402d}.contact-line:last-child{border:0}.contact-line small{display:block;color:#c7a987;text-transform:uppercase;letter-spacing:1.5px;font-size:10px;font-weight:800}.contact-line strong{font-size:18px}.contact .primary{background:#c18a51;color:#24170f;margin-top:18px}.footer{background:#1d130e;color:#b9a899;padding:20px 0;font-size:12px}.footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#fffdf9;padding:20px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.hero{padding:55px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.hero-art{min-height:300px}.wood-card{height:280px;width:280px}.cards{grid-template-columns:1fr 1fr}.about-panel{min-height:220px}section{padding:58px 0}}
+    @media(max-width:480px){.cards{grid-template-columns:1fr}.brand{font-size:13px}.hero h1{font-size:43px}.ticks{grid-template-columns:1fr}.contact h2{font-size:35px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">R</span><span>RAJA RAJESHWARI<small>TIMBER DEPOT</small></span></a>
+    <button class="menu" aria-label="Toggle menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <nav class="links"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Timber • Doors • Craftsmanship</div><h1>Quality wood.<br><span>Beautiful spaces.</span></h1><p>Your destination for timber, elegant doors and frames. Find the right materials to bring your home and project ideas to life.</p><div class="actions"><a class="btn primary" href="tel:9347045078">Call 93470 45078</a><a class="btn secondary" href="#products">Explore products</a></div></div>
+    <div class="hero-art" aria-label="Decorative wooden door illustration"><div class="wood-card"></div><div class="art-tag">Crafted for your home</div></div>
+  </div></section>
+  <section class="products" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">What we offer</div><h2>Products & services</h2><p>Explore our range of timber products and door styles.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-top"></div><div class="card-body"><h3>Teak Doors</h3><p>Classic teak door options for a timeless look.</p></div></article>
+      <article class="card"><div class="card-top"></div><div class="card-body"><h3>Teak Frames</h3><p>Quality teak frames for your door requirements.</p></div></article>
+      <article class="card"><div class="card-top"></div><div class="card-body"><h3>WPC Doors & Frames</h3><p>Modern WPC options for residential and project needs.</p></div></article>
+      <article class="card"><div class="card-top"></div><div class="card-body"><h3>Laminated Sunmica Doors</h3><p>Decorative laminated finishes in a range of styles.</p></div></article>
+      <article class="card"><div class="card-top"></div><div class="card-body"><h3>Veneer Doors</h3><p>Natural wood-look finishes with an elegant appearance.</p></div></article>
+    </div>
+  </div></section>
+  <section class="about" id="about"><div class="wrap about-grid">
+    <div class="about-panel"><strong>Make every entrance memorable.</strong><span>Thoughtful materials for homes, renovations and projects.</span></div>
+    <div class="about-copy"><div class="eyebrow">About our business</div><h2>Helping you choose the right wood and doors.</h2><p>At Raja Rajeshwari Timber Depot, we bring together timber products and door and frame options in one place. Whether you are building, renovating or upgrading a space, get in touch to discuss what you need.</p><div class="ticks"><div>Teak doors & frames</div><div>WPC doors & frames</div><div>Laminated doors</div><div>Veneer doors</div><div>Personal assistance</div></div></div>
+  </div></section>
+  <section class="contact" id="contact"><div class="wrap contact-grid">
+    <div><div class="eyebrow" style="color:#d8aa75">Get in touch</div><h2>Let’s talk about your next project.</h2><p>Call us to ask about products, availability and your requirements. We’ll be happy to help.</p><a class="btn primary" href="https://wa.me/919347045078" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <div class="contact-box"><div class="contact-line"><small>Business</small><strong>Raja Rajeshwari Timber Depot</strong></div><div class="contact-line"><small>Phone / WhatsApp</small><strong><a href="tel:9347045078">93470 45078</a></strong></div><div class="contact-line"><small>Address</small><strong>[Add your shop address]</strong></div><div class="contact-line"><small>Business hours</small><strong>[Add your opening hours]</strong></div></div>
+  </div></section>
+</main>
+<footer class="footer"><div class="wrap"><span>© <span id="year"></span> Raja Rajeshwari Timber Depot. All rights reserved.</span><span>Quality timber & door solutions</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));</script>
+</body>
+</html>
